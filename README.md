@@ -38,3 +38,5 @@ To demonstrate practical Linux system administration,
 troubleshooting, scripting and automation skills.
 
 Additional project: Linux networking and troubleshooting.
+
+And also a practice path

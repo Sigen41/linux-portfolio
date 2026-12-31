@@ -36,3 +36,5 @@ A Bash script that:
 
 To demonstrate practical Linux system administration,
 troubleshooting, scripting and automation skills.
+
+Additional project: Linux networking and troubleshooting.
